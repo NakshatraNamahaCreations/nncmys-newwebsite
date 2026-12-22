@@ -1,0 +1,961 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+.ecom-hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background-image: url('/images/ttt.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+.ecom-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.ecom-content {
+  color: white;
+  text-align: left;
+  max-width: 800px;
+  width: 100%;
+}
+
+.ecom-content h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.ecom-content p {
+  font-size: 1.12rem;
+  line-height: 1.8;
+}
+
+.ecom-section {
+  padding: 0px 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Poppins', sans-serif;
+  padding-top: 50px;
+}
+
+.ecom-title-wrapper {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.ecom-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.ecom-section-wrapper {
+  text-align: justify;
+  /* padding: 0 20px; */
+}
+
+.ecom-description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  /* max-width: 950px; */
+  margin: 0 auto;
+}
+
+  .talk-btn {
+    display: inline-flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #fff;
+    transition: all 0.3s ease;
+    text-decoration: none;
+  }
+
+  .talk-btn .icon {
+    margin-left: 8px;
+    transition: transform 0.3s ease;
+  }
+
+  .talk-btn:hover .icon {
+    transform: translateX(4px);
+  }
+
+  .talk-btn:hover {
+    color: #fff;
+    border-color: #aaa;
+  }
+
+/* Services Grid */
+.ecom-service-wrapper {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ecom-service-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.ecom-service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  border-top: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+      /* gap: 50px; */
+}
+
+.ecom-service-card {
+  border-right: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  padding: 30px 40px;
+  background-color: #fff;
+  text-align: left;
+}
+
+.ecom-service-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 15px;
+  filter: brightness(0) saturate(100%) invert(40%) sepia(71%) saturate(639%) hue-rotate(167deg) brightness(95%) contrast(91%);
+}
+
+.ecom-service-heading {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.ecom-service-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #444;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.ecommerce-process-wrapper {
+  padding: 50px 20px;
+  /* background-color: #f7f7f7; */
+ font-family: 'Poppins', sans-serif;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ecommerce-process-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+  
+}
+
+.ecommerce-process-subtitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0ea5e9;
+  margin-bottom: 30px;
+}
+
+.ecommerce-process-desc {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  padding: 0 10px;
+}
+
+.ecommerce-section-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 150px;
+  background-color: #fff;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.ecommerce-section-left {
+  flex: 1;
+  max-width: 100%;
+  padding-left: 150px;
+}
+
+.ecommerce-section-left h2 {
+  font-size: 34px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.ecommerce-section-left p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.ecommerce-section-list {
+  display: flex;
+  gap: 40px;
+}
+
+.ecommerce-section-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.ecommerce-section-list li {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #4a4a4a;
+  cursor: default;
+  transition: color 0.3s ease;
+}
+
+.ecommerce-section-list li:hover {
+  color: #0056b3;
+}
+
+.ecommerce-section-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.ecommerce-section-right img {
+  max-width: 400px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Wrapper for eCommerce feature cards */
+.ecommerce-feature-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Each card */
+.ecommerce-feature-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 25px;
+  text-align: left;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Icon circle */
+.ecommerce-feature-icon {
+  width: 60px;
+  height: 60px;
+  /* background: #ffe6e0; */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Title */
+.ecommerce-feature-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+/* Description */
+.ecommerce-feature-desc {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.wp-intro-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 60px 40px;
+  max-width: 1300px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.wp-intro-left {
+  flex: 1 1 55%;
+}
+
+.wp-intro-left h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.wp-intro-left h2 span {
+  color: #dd0031;
+}
+
+.wp-version-text {
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.wp-version-text .highlight {
+  color: #dd0031;
+}
+
+.wp-feature-list {
+  list-style: none;
+  padding-left: 0;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.wp-feature-list li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.wp-feature-list li svg {
+  color: #444;
+  min-width: 16px;
+  margin-top: 4px;
+}
+
+.wp-cta-box {
+  background: #f8f2f2;
+  border-left: 4px solid #dd0031;
+  padding: 20px 25px;
+  margin-top: 30px;
+  border-radius: 6px;
+  max-width: 95%;
+}
+
+.wp-cta-button {
+  margin-top: 12px;
+  padding: 8px 18px;
+  background: #dd0031;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.wp-cta-button:hover {
+  background: #c8002c;
+}
+
+.wp-intro-right {
+  flex: 1 1 40%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.wp-feature-box {
+  background: #f4f4f4;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.wp-feature-icon {
+  background: #dd0031;
+  color: white;
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wp-feature-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111;
+}
+
+/* Tablet - 1024px and below */
+@media (max-width: 1022px) {
+  .ecommerce-section-wrapper {
+    padding: 60px 30px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ecommerce-section-left {
+    padding-left: 0;
+    margin-bottom: 30px;
+  }
+
+  .ecommerce-section-list {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .wp-intro-wrapper {
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .wp-intro-right {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+}
+
+/* Tablet/Mobile - 768px and below */
+@media (max-width: 768px) {
+  .ecom-hero {
+    height: 300px;
+  }
+   .ecom-title {
+    font-size: 2rem;
+  }
+
+.ecom-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.ecom-content {
+  color: white;
+  text-align: left;
+  max-width: 800px;
+  width: 100%;
+}
+
+.ecom-content h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.ecom-content p {
+  font-size: 1.12rem;
+  line-height: 1.8;
+}
+
+  .ecom-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    padding: 0 15px;
+  }
+
+  .ecom-section {
+    padding: 60px 15px;
+  }
+
+  .talk-btn {
+    display: none;
+  }
+
+  .ecom-content h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .ecom-content p {
+    font-size: 1rem;
+    /* text-align: center; */
+  }
+
+  .ecom-section,
+  .ecom-service-wrapper,
+  .ecommerce-process-wrapper,
+  .ecommerce-feature-wrapper {
+    padding: 50px 15px;
+  }
+.ecom-service-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+  .ecom-title {
+    font-size: 2rem;
+  }
+
+  .ecom-service-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .ecommerce-feature-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .ecommerce-section-left h2 {
+    font-size: 28px;
+  }
+
+  .ecommerce-section-left p,
+  .ecommerce-section-list li {
+    font-size: 15px;
+  }
+
+  .wp-intro-left h2 {
+    font-size: 1.5rem;
+  }
+
+  .wp-feature-list {
+    font-size: 16px;
+  }
+
+  .wp-intro-right {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+ 
+}
+
+/* Mobile - 425px and below */
+@media (max-width: 425px) {
+  .ecom-hero {
+    height: 220px;
+  }
+ .ecom-content h1 {
+    font-size: 1.6rem;
+  }
+
+  .ecom-content p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .ecom-section {
+    padding: 40px 10px;
+  }
+  .ecom-content h1 {
+    font-size: 1.6rem;
+  }
+
+  .ecom-content p {
+    font-size: 0.95rem;
+  }
+
+  .ecom-title {
+    font-size: 1.5rem;
+  }
+
+  .ecommerce-process-title {
+    font-size: 1.8rem;
+  }
+
+  .ecommerce-process-subtitle {
+    font-size: 1rem;
+  }
+
+  .ecommerce-section-left h2 {
+    font-size: 22px;
+  }
+
+  .ecommerce-section-left p {
+    font-size: 14px;
+  }
+
+  .ecommerce-section-right img {
+    max-width: 100%;
+  }
+
+  .ecom-service-card {
+    padding: 20px;
+  }
+
+  .ecommerce-feature-card {
+    padding: 20px;
+  }
+
+  .wp-intro-left h2 {
+    font-size: 1.3rem;
+  }
+
+  .wp-feature-list {
+    font-size: 14px;
+  }
+
+  .wp-cta-box {
+    padding: 15px;
+  }
+
+  .wp-intro-right {
+    grid-template-columns: 1fr;
+  }
+
+
+  .talk-btn {
+    display: none;
+  }
+}
+
+/* banner contact */
+.heroBannerWrapper {
+  position: relative;
+  width: 100%;
+  min-height: clamp(420px, 90vh, 840px);
+  display: grid;
+  grid-template-columns: 1fr;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Full-height inner wrapper */
+.inner {
+  position: relative;
+  z-index: 2;
+  min-height: inherit;
+  height: 100%;
+  display: flex;
+}
+.inner > .row {
+  flex: 1 1 auto;
+  min-height: inherit;
+}
+
+/* Background Image Animation */
+.carouselBgImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: center;
+  animation: abt-kenburns 18s ease-in-out infinite alternate;
+  filter: saturate(108%);
+}
+@keyframes abt-kenburns {
+  0% {
+    transform: scale(1) translateZ(0);
+  }
+  100% {
+    transform: scale(1.08) translateZ(0);
+  }
+}
+
+/* Overlay */
+.blackOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.45),
+    rgba(0, 0, 0, 0.55) 32%,
+    rgba(0, 0, 0, 0.68)
+  );
+  z-index: 1;
+}
+
+/* Left content */
+.carouselBannerLeft {
+  position: relative;
+  z-index: 2;
+  max-width: 1160px;
+  width: 100%;
+  margin: 0 auto;
+  padding: clamp(18px, 3vw, 28px) clamp(14px, 3vw, 24px);
+  min-height: inherit;
+  display: grid;
+  align-content: center;
+  gap: clamp(10px, 1.6vw, 18px);
+  animation: abt-fade 0.6s ease-out forwards;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  color: #cfd6df;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.02em;
+  opacity: 0;
+  transform: translateY(6px);
+  animation: abt-slideUp 0.5s 0.15s ease-out forwards;
+}
+.breadcrumbs ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.breadcrumbs li a {
+  color: #eaf1f9;
+  text-decoration: none;
+}
+.breadcrumbs li::after {
+  content: "›";
+  margin: 0 6px;
+  opacity: 0.6;
+}
+.breadcrumbs li:last-child::after {
+  content: "";
+  margin: 0;
+}
+.breadcrumbsCurrent {
+  color: #ffffff;
+  opacity: 0.92;
+}
+
+/* Title and Subtitle */
+.title {
+  margin: 0;
+  color: #fff;
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+ font-size: clamp(28px, 5vw, 50px);
+  max-width: 980px;
+  opacity: 0;
+  transform: translateY(8px);
+  animation: abt-slideUp 0.55s 0.25s ease-out forwards
+}
+.subtitle {
+  margin: 4px 0 8px;
+  color: #e9eef6;
+  font-size: clamp(14px, 1.5vw, 16px);
+  line-height: 1.55;
+  max-width: 820px;
+  opacity: 0;
+  transform: translateY(10px);
+  animation: abt-slideUp 0.55s 0.35s ease-out forwards;
+}
+
+/* Contact Card */
+.contactCard {
+  background: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  padding: 22px 22px 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  color: rgba(20, 20, 20, 0.85);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  z-index: 2;
+}
+.contactHeading {
+  margin: 0 0 14px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  font-size: 24px;
+  text-align: center;
+}
+
+/* Scroll Explore */
+.scrollExplore {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #e8edf6;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  font-size: 12px;
+  z-index: 2;
+  opacity: 0;
+  animation: abt-fade 0.6s 0.6s ease forwards,
+    abt-floaty 3s 1.2s ease-in-out infinite;
+}
+@keyframes abt-floaty {
+  0%,
+  100% {
+    transform: translate(-50%, 0);
+  }
+  50% {
+    transform: translate(-50%, -4px);
+  }
+}
+
+/* Animations */
+@keyframes abt-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes abt-slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .carouselBannerLeft {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+}
+@media (max-width: 576px) {
+  .scrollExplore {
+    bottom: 12px;
+    font-size: 11px;
+  }
+}
+
+/* ===============================
+   Mobile polish: hero + breadcrumbs
+   =============================== */
+
+/* Tablet and down */
+@media (max-width: 992px) {
+  /* shrink overall height and add breathing room */
+  .heroBannerWrapper {
+    min-height: 72vh;
+  }
+
+  /* center the left column content on smaller screens */
+  .carouselBannerLeft {
+    padding-top: 120px;
+    padding-bottom: 32px;
+    text-align: center;
+    align-content: start;
+  }
+
+  /* breadcrumbs: smaller, centered, wrap nicely */
+  .breadcrumbs {
+    font-size: 15px;                 /* keep readable */
+    justify-content: center;
+  }
+  .breadcrumbs ol {
+    justify-content: center;
+    gap: 6px;
+  }
+  .breadcrumbs li::after {
+    margin: 0 4px;
+  }
+
+  /* headline + subcopy */
+  .title {
+    font-size: clamp(26px, 7vw, 42px);
+    line-height: 1.08;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 92%;
+  }
+  .subtitle {
+    font-size: 15.5px;
+    line-height: 1.6;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 92%;
+  }
+
+  /* if you render a right-column form in the hero, add some spacing above it */
+.contactCard {
+  background: #fff; /* white background */
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 18px;
+  padding: 22px 22px 18px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.35);
+  color: rgba(20,20,20,0.85);
+  backdrop-filter: blur(6px); /* causes background to show through */
+  -webkit-backdrop-filter: blur(6px);
+  z-index: 2;
+}
+
+
+  /* soften overlay on small screens so text pops */
+  .blackOverlay {
+    background: linear-gradient(
+      180deg,
+      rgba(0,0,0,.35),
+      rgba(0,0,0,.52) 28%,
+      rgba(0,0,0,.62)
+    );
+  }
+}
+
+/* Phones */
+@media (max-width: 576px) {
+  .heroBannerWrapper {
+    min-height: 64vh; /* a bit shorter on small phones */
+  }
+
+  .breadcrumbs {
+    font-size: 14px;
+  }
+  /* prevent long crumbs from overflowing: ellipsis on middle item */
+  .breadcrumbs ol {
+    max-width: 92vw;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .breadcrumbs li:nth-child(2) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 52vw;
+  }
+
+  .title {
+    font-size: clamp(24px, 8vw, 36px);
+    letter-spacing: 0;
+  }
+  .subtitle {
+    font-size: 15px;
+    opacity: .96;
+  }
+
+  /* optionally hide the scroll hint on tiny screens */
+  .scrollExplore {
+    display: none;
+  }
+}
+
+/* If you show a form on the right inside the hero, make it truly mobile-friendly */
+@media (max-width: 768px) {
+  .contactCard {
+    border-radius: 14px;
+    padding: 18px 16px;
+    box-shadow: 0 14px 38px rgba(0,0,0,.32);
+  }
+  .contactHeading {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+}

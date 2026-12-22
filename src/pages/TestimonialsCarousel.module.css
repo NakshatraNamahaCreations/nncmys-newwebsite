@@ -1,0 +1,155 @@
+/* Section container + background (same vibe as your contactConsultHero: no image, brand glows) */
+.section8 {
+  position: relative;
+  padding: 80px 0 90px;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* dark, glossy background with vertical light bars + brand glows */
+.bg {
+  position: absolute;
+  inset: 0;
+
+  /* order matters: bars at the bottom, glows above, vignette on top */
+  background:
+    /* vertical bars (adjust last number for spacing) */
+    repeating-linear-gradient(
+      90deg,
+      rgba(255,255,255,.06) 0 2px,      /* 1px light line */
+      rgba(0,0,0,0)        2px 70px     /* transparent gap width */
+    ),
+
+    /* brand glows (blue top-right, orange bottom sides) */
+    radial-gradient(60% 55% at 78% 22%, rgba(34,171,226,.35), transparent 70%),
+    radial-gradient(65% 52% at 12% 82%, rgba(255,124,64,.28), transparent 70%),
+    radial-gradient(50% 40% at 94% 84%, rgba(255,124,64,.18), transparent 75%),
+
+    /* base */
+    #0b0f14;
+  
+  /* soften edges like a vignette */
+  box-shadow: inset 0 0 240px rgba(0,0,0,.7);
+  z-index: -1;
+}
+
+.section8::before,
+.section8::after{
+  content:"";
+  position:absolute;
+  filter: blur(28px);
+  pointer-events: none;
+  z-index:-1;
+}
+.section8::before{
+  width: 360px; height: 260px; left:-6%; bottom: 10%;
+  background: radial-gradient(closest-side, rgba(34,171,226,.35), transparent 70%);
+}
+.section8::after{
+  width: 420px; height: auto; right:-6%; top:-8%;
+  background: radial-gradient(closest-side, rgba(255,0,0,.30), transparent 70%);
+}
+
+/* Heading & subcopy */
+.sec8Heading{
+  margin:0 0 8px;
+  text-align:center;
+  font-weight:800;
+  font-size: clamp(28px, 3.2vw, 42px);
+  letter-spacing:.01em;
+}
+.sec8Text{
+  margin:0 auto 34px;
+  text-align:center;
+  max-width: 900px;
+  color: rgba(230,233,239,.96);
+  font-size: clamp(14px,1.35vw,18px);
+  line-height:1.65;
+}
+
+/* Marquee rows */
+.wrapper8{ overflow:hidden; }
+.slider8{ position:relative; }
+.slider8:is(:hover, :focus-within) .slidetrack8{ animation-play-state: paused; }
+.isRunning .slidetrack8{ animation-play-state: running; }
+
+.slidetrack8{
+  display:flex;
+  gap: 18px;
+  width: max-content;
+}
+.trackA{ animation: marquee-left 40s linear infinite; }
+.trackB{ animation: marquee-right 40s linear infinite; }
+
+@keyframes marquee-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@keyframes marquee-right {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+
+/* Each slide/card container (width matches visual in screenshot) */
+.slide8 {
+  flex: 0 0 420px; /* width */
+  height: auto;  
+}
+
+@media (max-width: 992px){
+  .slide8{ flex-basis: 340px; }
+}
+@media (max-width: 576px){
+  .slide8{ flex-basis: 280px; }
+}
+
+/* Card layout (glassy) */
+.card{
+  height: 100%;
+  padding: 16px 16px 14px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 28px rgba(0,0,0,.28);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 12px 36px rgba(0,0,0,.34);
+}
+
+/* Profile row */
+.profile{
+  display:flex; align-items:center;
+  gap:12px; margin-bottom:10px; position:relative;
+}
+.avatar{
+  border-radius:50%; object-fit:cover;
+  border:2px solid rgba(255,255,255,.25);
+}
+.meta{ display:grid; gap:2px; }
+.name{ margin:0; font-size:16px; font-weight:800; letter-spacing:.01em; }
+.role{ margin:0; font-size:13.5px; color:rgba(255,255,255,.75); }
+
+/* Quote mark */
+.quoteMark{
+  position:absolute; right:6px; top:0;
+  width:24px; height:24px; opacity:.35; filter: invert(1);
+}
+
+/* Body text */
+.text{
+  margin:8px 0 10px;
+  color: rgba(255,255,255,.96);
+  font-size:15.5px; line-height:1.6;
+
+}
+.readMore{
+  color:#22abe2; font-weight:700; cursor: pointer;
+}
+
+/* Stars */
+.stars{ display:flex; gap:3px; }
+.star{ width:16px; height:16px; fill: rgba(255,255,255,.28); }
+.starFill{ fill:#ffc34d; }

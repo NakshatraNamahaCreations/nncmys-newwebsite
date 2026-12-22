@@ -1,0 +1,146 @@
+/* Section Background */
+.section {
+  /* background:
+    radial-gradient(900px 420px at 15% 15%, rgba(34, 171, 226, 0.12), transparent 60%),
+    radial-gradient(900px 420px at 85% 85%, rgba(255, 73, 73, 0.10), transparent 60%),
+    #0b0f14; */
+    background: #0e2a44;
+  color: #ffffff;
+  padding: 60px 0;
+}
+
+/* Heading */
+.heading {
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  font-size: clamp(24px, 3.2vw, 38px);
+  margin-bottom: 6px;
+}
+
+.sub {
+  max-width: 740px;
+  color: #e6edf7;
+  opacity: 0.9;
+  font-size: clamp(14px, 1.4vw, 18px);
+  margin-bottom: 0;
+}
+
+/* Card Container */
+.card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform .22s ease, box-shadow .25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Gradient Border */
+.borderGlow {
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+  padding: 1px;
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+}
+
+.borderGlow--blue {
+  background: linear-gradient(135deg, rgba(34,171,226,0.6), rgba(255,255,255,0.08));
+}
+
+.borderGlow--red {
+  background: linear-gradient(135deg, rgba(255,73,73,0.55), rgba(255,255,255,0.08));
+}
+
+.borderGlow--green {
+  background: linear-gradient(135deg, rgba(31,214,128,0.55), rgba(255,255,255,0.08));
+}
+
+.borderGlow--yellow {
+  background: linear-gradient(135deg, rgba(241,182,10,0.55), rgba(255,255,255,0.08));
+}
+
+/* Card Inner */
+.cardInner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 22px 20px 18px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Icon Styles */
+.iconBadge {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.iconBadge--blue {
+  background: linear-gradient(180deg, #39b9ee, #22abe2);
+  color: #001018;
+}
+
+.iconBadge--red {
+  background: linear-gradient(180deg, #ff6a6a, #ff4949);
+  color: #190001;
+}
+
+.iconBadge--green {
+  background: linear-gradient(180deg, #36e89e, #1fd680);
+  color: #00140b;
+}
+
+.iconBadge--yellow {
+  background: linear-gradient(180deg, #ffd86a, #f1b60a);
+  color: #171000;
+}
+
+/* Text */
+.title {
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  font-size: 20px;
+  margin: 2px 0 8px;
+  color: #ffffff;
+}
+
+.text {
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: #cfd7e3;
+  margin: 0 0 14px;
+}
+
+/* CTA link */
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  font-size: 13px;
+  color: #ffffff;
+  opacity: 0.92;
+  cursor: pointer;
+}
+
+.cta svg {
+  transform: translateY(1px);
+}

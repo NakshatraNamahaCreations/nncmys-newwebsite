@@ -1,0 +1,214 @@
+.footer-wrapper {
+  background-color: #032C3F;
+  color: #fff;
+  padding: 60px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-title {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+ 
+}
+
+.footer-links li {
+  font-size: 1.1rem !important;
+}
+
+.footer-links a {
+  color: #edf0f6;
+  text-decoration: none;
+  font-weight: normal;
+  font-size: 16px;
+  transition: color 0.3s ease-in-out;
+}
+
+.footer-links a:hover {
+  color: #f7a900;
+}
+
+/* Contacts */
+.footer-contacts {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+}
+
+.footer-contacts a{
+  color: #edf0f6;
+
+}
+
+.footer-contacts li {
+  margin-bottom: 20px;
+  line-height: 1.5;
+    font-size: 14px;
+}
+
+.footer-contacts i {
+  color: #fff;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+/* Social Icons */
+.footer-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.footer-social-icons img {
+  width: 32px;
+  height: 32px;
+  transition: transform 0.3s ease;
+  border-radius: 50%;
+}
+
+.footer-social-icons img:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive Grid Columns */
+.footer-column {
+  padding: 0 30px;
+  margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+  .footer-column {
+    margin-bottom: 0;
+  }
+}
+/* =========================
+   Brand palettes
+   ========================= */
+.themeTeal {
+  --bg-deep: #002a3a;
+  --ink: #fff;
+  --ink-soft: rgba(255, 255, 255, 0.85);
+  --accent: #ffffff;
+  --divider: rgba(255, 255, 255, 0.18);
+}
+
+/* =========================
+   General band layout
+   ========================= */
+.bar {
+  background: var(--bg-deep);
+  color: var(--ink);
+ font-family: 'Poppins', sans-serif;
+  padding: 10px 0;
+}
+
+.inner {
+  max-width: 85%;
+  margin: 0 auto;
+  /* padding: 0 16px; */
+}
+
+.title {
+  font-size: clamp(18px, 2vw, 26px);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 16px;
+  letter-spacing: 0.02em;
+}
+
+/* =========================
+   Row Structure
+   ========================= */
+.list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.row {
+  border-top: 1px solid var(--divider);
+  padding-top: 10px;
+  padding-bottom: 4px;
+}
+
+.row:first-child {
+  border-top: none;
+}
+
+/* Label above links */
+.label {
+  display: block;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+/* =========================
+   Links Styling
+   ========================= */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  line-height: 1.8;
+}
+
+/* Inline link style — continues below label */
+.link {
+  position: relative;
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+/* Separator like Flipkart */
+.link:not(:last-child)::after {
+  content: "|";
+  color: var(--divider);
+  margin-left: 12px;
+}
+
+/* Hover and focus */
+.link:hover,
+.link:focus {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* =========================
+   Mobile
+   ========================= */
+@media (max-width: 768px) {
+  .bar {
+    padding: 20px 0;
+  }
+
+  .label {
+    font-size: 13px;
+  }
+
+  .link {
+    font-size: 13px;
+  }
+
+  .links {
+    gap: 4px 10px;
+  }
+}
